@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="Tensorline">
+  <rect width="40" height="40" rx="10" fill="#0d3b4c"/>
+  <path d="M9 13h22M20 13v16" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M9 27h7m8 0h7" stroke="#3fc1a5" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
